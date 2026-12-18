@@ -2,9 +2,15 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Local Connect | On The Road Cheonmasan</title>
+  <title>On The Road Studio | Korean Cooking, Flower &amp; Coffee Classes in Busan</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Local Connect - On The Road Cheonmasan offers Korean cooking, craft, flower, and coffee classes in Busan, South Korea." />
+  <meta name="description" content="On The Road Studio — a local healing space at Cheonmasan Sky Observatory, Seo-gu, Busan. Korean cooking classes, hand-drip coffee, flower &amp; aroma one-day classes, wedding bouquets and sunset proposal styling. Open daily 09:00–21:00." />
+  <meta name="theme-color" content="#1d4ed8" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="On The Road Studio — Busan, Cheonmasan" />
+  <meta property="og:description" content="Korean cooking, hand-drip coffee and flower classes with a Busan harbor sunset view. 2F, Cheonmasan Sky Observatory, Seo-gu, Busan. Open daily 09:00–21:00." />
+  <meta property="og:image" content="images/hero-sunset.jpg" />
+  <link rel="icon" href="images/logo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -32,6 +38,7 @@
       color: var(--text);
       background-color: var(--bg);
       line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
     }
 
     a {
@@ -41,18 +48,14 @@
 
     img {
       max-width: 100%;
+      height: auto;
       display: block;
       border-radius: 16px;
     }
 
-    .img-muted {
-      opacity: 0.96;
-    }
-
-    .img-note {
-      font-size: 0.78rem;
-      color: var(--muted);
-      margin-top: 6px;
+    .ko {
+      font-family: "Poppins", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+      word-break: keep-all;
     }
 
     /* Layout */
@@ -88,14 +91,11 @@
       color: var(--primary);
     }
 
-    .logo span {
-      color: var(--accent);
-    }
-
     .logo img {
       height: 42px;
       width: auto;
       display: block;
+      border-radius: 8px;
     }
 
     .nav-links {
@@ -115,6 +115,7 @@
     }
 
     .nav-btn {
+      display: inline-block;
       padding: 8px 16px;
       border-radius: 999px;
       background: var(--primary);
@@ -134,6 +135,10 @@
       display: none;
       cursor: pointer;
       font-size: 1.5rem;
+      background: none;
+      border: none;
+      color: var(--text);
+      line-height: 1;
     }
 
     /* Hero */
@@ -170,6 +175,11 @@
     .hero-subtitle {
       font-size: 0.98rem;
       color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .hero-subtitle.ko {
+      font-size: 0.9rem;
       margin-bottom: 24px;
     }
 
@@ -182,11 +192,13 @@
     }
 
     .btn-primary {
+      display: inline-block;
       padding: 12px 22px;
       border-radius: 999px;
       background: linear-gradient(135deg, var(--primary), #2563eb);
       color: var(--white);
       border: none;
+      font-family: inherit;
       font-weight: 600;
       font-size: 0.95rem;
       cursor: pointer;
@@ -198,6 +210,7 @@
     }
 
     .btn-ghost {
+      display: inline-block;
       padding: 11px 20px;
       border-radius: 999px;
       background: var(--white);
@@ -214,7 +227,7 @@
     .hero-meta {
       display: flex;
       flex-wrap: wrap;
-      gap: 16px;
+      gap: 8px 16px;
       font-size: 0.8rem;
       color: var(--muted);
     }
@@ -230,14 +243,25 @@
       height: 6px;
       background: #22c55e;
       border-radius: 999px;
+      flex: none;
     }
 
     .hero-card {
       background: var(--white);
       border-radius: 24px;
-      padding: 22px;
+      padding: 18px;
       box-shadow: var(--shadow-soft);
       border: 1px solid #e5e7eb;
+    }
+
+    .hero-card img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+    }
+
+    .hero-card-body {
+      padding: 14px 6px 4px;
     }
 
     .hero-card-badge {
@@ -250,7 +274,7 @@
       color: var(--primary);
       font-size: 0.7rem;
       font-weight: 600;
-      margin-bottom: 14px;
+      margin-bottom: 10px;
       text-transform: uppercase;
       letter-spacing: 0.08em;
     }
@@ -264,39 +288,21 @@
     .hero-card-text {
       font-size: 0.85rem;
       color: var(--muted);
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .hero-taglist {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin-bottom: 16px;
     }
 
     .tag {
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       padding: 4px 10px;
       border-radius: 999px;
       background: #f3f4f6;
       color: #4b5563;
-    }
-
-    .hero-stats {
-      display: flex;
-      gap: 16px;
-      flex-wrap: wrap;
-      font-size: 0.8rem;
-    }
-
-    .hero-stat {
-      flex: 1;
-      min-width: 80px;
-    }
-
-    .hero-stat strong {
-      display: block;
-      font-size: 1.1rem;
     }
 
     /* Sections */
@@ -313,10 +319,14 @@
       font-size: 0.9rem;
       color: var(--muted);
       margin-bottom: 26px;
-      max-width: 520px;
+      max-width: 620px;
     }
 
-    /* About Section */
+    .section-subtitle.ko {
+      margin-top: -18px;
+    }
+
+    /* About */
     .about-grid {
       display: grid;
       grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
@@ -351,11 +361,22 @@
       color: var(--primary);
     }
 
-    /* Programs / Services */
+    .about-photo {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      margin-top: 14px;
+    }
+
+    /* Cards */
     .cards-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 20px;
+    }
+
+    .cards-grid + .cards-grid {
+      margin-top: 20px;
     }
 
     .card {
@@ -369,10 +390,25 @@
       justify-content: space-between;
     }
 
+    .card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      margin-bottom: 14px;
+    }
+
     .card-title {
       font-size: 1rem;
       font-weight: 600;
       margin-bottom: 6px;
+    }
+
+    .card-title .ko-sub {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--muted);
+      margin-top: 2px;
     }
 
     .card-text {
@@ -398,7 +434,115 @@
       margin-top: 6px;
     }
 
-    /* Highlight / Features */
+    .group-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 30px 0 14px;
+    }
+
+    .group-label:first-of-type {
+      margin-top: 6px;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .gallery figure {
+      margin: 0;
+      background: var(--white);
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      border-radius: 0;
+      transition: transform 0.4s ease;
+    }
+
+    .gallery figure:hover img {
+      transform: scale(1.03);
+    }
+
+    .gallery figcaption {
+      font-size: 0.78rem;
+      color: var(--muted);
+      padding: 9px 12px 11px;
+    }
+
+    .gallery .tall img {
+      object-position: center 35%;
+    }
+
+    /* Grand sale highlight */
+    .sale {
+      background: linear-gradient(135deg, #1d4ed8, #7c3aed);
+      color: var(--white);
+      border-radius: 24px;
+      padding: 28px 26px;
+      box-shadow: 0 24px 60px rgba(29, 78, 216, 0.28);
+    }
+
+    .sale-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 24px;
+      align-items: center;
+    }
+
+    .sale-badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.18);
+      margin-bottom: 10px;
+    }
+
+    .sale h3 {
+      font-size: 1.35rem;
+      line-height: 1.3;
+      margin-bottom: 8px;
+    }
+
+    .sale p {
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.88);
+      margin-bottom: 8px;
+    }
+
+    .sale .sale-period {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .sale .btn-white {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 999px;
+      background: var(--white);
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.9rem;
+      justify-self: start;
+    }
+
+    /* Approach */
     .highlight {
       background: linear-gradient(135deg, #eff6ff, #fdf2f8);
       border-radius: 24px;
@@ -430,12 +574,19 @@
     .check {
       margin-top: 4px;
       font-size: 0.9rem;
+      color: var(--primary);
     }
 
     .highlight-note {
       font-size: 0.8rem;
       color: #4b5563;
       margin-top: 6px;
+    }
+
+    .highlight img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
     }
 
     /* Contact */
@@ -449,59 +600,95 @@
     .contact-card {
       background: var(--white);
       border-radius: var(--radius-lg);
-      padding: 20px;
+      padding: 22px;
       border: 1px solid #e5e7eb;
       box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    .contact-card h3 {
+      font-size: 1rem;
+      margin-bottom: 12px;
     }
 
     .contact-item {
       font-size: 0.9rem;
       color: var(--muted);
-      margin-bottom: 8px;
+      margin-bottom: 10px;
     }
 
-    .contact-item span {
+    .contact-item span.label {
+      display: block;
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: #9ca3af;
+      margin-bottom: 1px;
+    }
+
+    .contact-item a,
+    .contact-item strong {
       font-weight: 600;
       color: var(--text);
     }
 
-    form {
+    .contact-item a:hover {
+      color: var(--primary);
+    }
+
+    .contact-item .ko-line {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 400;
+    }
+
+    .form-buttons {
       display: grid;
       gap: 10px;
-      margin-top: 6px;
+      margin-top: 4px;
     }
 
-    label {
-      font-size: 0.8rem;
-      font-weight: 500;
-      color: #4b5563;
-      margin-bottom: 2px;
+    .form-buttons a {
+      display: block;
+      text-align: center;
+      padding: 13px 18px;
+      border-radius: 14px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid var(--primary);
+      color: var(--primary);
+      background: var(--white);
+      transition: background 0.2s ease, color 0.2s ease;
     }
 
-    input, textarea {
-      width: 100%;
-      padding: 8px 10px;
-      border-radius: 10px;
-      border: 1px solid #d1d5db;
-      font-family: inherit;
-      font-size: 0.9rem;
-      resize: vertical;
+    .form-buttons a:hover {
+      background: var(--primary-light);
     }
 
-    input:focus, textarea:focus {
-      outline: none;
-      border-color: var(--primary);
-      box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.25);
+    .form-buttons a.primary {
+      background: linear-gradient(135deg, var(--primary), #2563eb);
+      color: var(--white);
+      border-color: transparent;
+      box-shadow: 0 14px 30px rgba(37, 99, 235, 0.28);
+    }
+
+    .form-buttons a.primary:hover {
+      opacity: 0.96;
     }
 
     .small-text {
       font-size: 0.78rem;
       color: var(--muted);
-      margin-top: 4px;
+      margin-top: 10px;
     }
 
-    button[type="submit"] {
-      margin-top: 6px;
+    .map-link {
+      display: inline-block;
+      margin-top: 4px;
+      font-size: 0.82rem;
+      color: var(--primary);
+      font-weight: 500;
     }
 
     /* Footer */
@@ -523,7 +710,8 @@
 
     .footer-links {
       display: flex;
-      gap: 12px;
+      flex-wrap: wrap;
+      gap: 14px;
     }
 
     .footer-links a {
@@ -537,16 +725,26 @@
       .about-grid,
       .cards-grid,
       .highlight-grid,
-      .contact-grid {
+      .contact-grid,
+      .sale-inner {
         grid-template-columns: minmax(0, 1fr);
       }
 
-      .cards-grid {
-        grid-template-columns: minmax(0, 1fr);
+      .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
       .hero {
         padding-top: 36px;
+      }
+
+      .hero-card {
+        order: -1;
+      }
+
+      .sale .btn-white {
+        justify-self: stretch;
+        text-align: center;
       }
     }
 
@@ -558,11 +756,13 @@
       .nav-links.open {
         display: flex;
         flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
         position: absolute;
         right: 16px;
-        top: 54px;
+        top: 62px;
         background: var(--white);
-        padding: 10px 14px;
+        padding: 14px 18px;
         border-radius: 14px;
         box-shadow: 0 16px 40px rgba(15, 23, 42, 0.15);
         border: 1px solid #e5e7eb;
@@ -574,6 +774,16 @@
 
       .hero-title {
         font-size: 1.8rem;
+      }
+
+      .gallery img {
+        height: 180px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .gallery {
+        grid-template-columns: minmax(0, 1fr);
       }
     }
 
@@ -587,84 +797,78 @@
   <header>
     <div class="container">
       <nav class="nav">
-        <div class="logo">
-          <img src="images/logo.jpg" alt="On The Road Cheonmasan logo" style="height:42px; width:auto;" />
-        </div>
+        <a class="logo" href="#top" aria-label="On The Road Studio home">
+          <img src="images/logo.jpg" alt="On The Road Studio logo" width="42" height="42" />
+        </a>
         <div class="nav-links" id="nav-links">
           <a href="#about">About</a>
           <a href="#programs">Classes</a>
+          <a href="#gallery">Gallery</a>
           <a href="#approach">Experience</a>
           <a href="#contact">Contact</a>
-          <button class="nav-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
-            Book a class
-          </button>
+          <a class="nav-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSetWowyfPVIwx1--eIpLa-6AFqLGdooi1s0FieLY15f2EWcQg/viewform" target="_blank" rel="noopener">Book a class</a>
         </div>
-        <div class="nav-toggle" id="nav-toggle">☰</div>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button>
       </nav>
     </div>
   </header>
 
-  <!-- Hero -->
   <main>
+    <!-- Hero -->
     <section class="hero" id="top">
       <div class="container hero-inner">
         <div>
-          <div class="eyebrow">Local Connect · On The Road · Cheonmasan</div>
+          <div class="eyebrow">On The Road Studio · Cheonmasan · Busan</div>
           <h1 class="hero-title">
-            Cook, create, and relax<br />
-            at <span>Cheonmasan in Busan.</span>
+            Cook, create, and slow down<br />
+            at <span>Cheonmasan, Busan.</span>
           </h1>
           <p class="hero-subtitle">
-            <strong>Local Connect – On The Road (Cheonmasan)</strong> is a cozy local space
-            where you can enjoy hands-on Korean cooking classes and healing workshops
-            with coffee, craft, and flowers. A quiet hilltop hideaway, just minutes
-            from the city.
+            <strong>On The Road Studio</strong> is a warm local studio at the top of
+            Cheonmasan in Seo-gu — Korean cooking classes, hand-drip coffee, and
+            flower &amp; aroma workshops, with a view of the Busan harbor sunset
+            from every window.
+          </p>
+          <p class="hero-subtitle ko">
+            부산 서구 천마산 하늘전망대 2층, <strong>온더로드 스튜디오</strong>입니다.
+            한식 쿠킹클래스·핸드드립 커피·플라워·아로마 원데이 클래스와
+            웨딩 부케·프로포즈·돌상 연출까지 함께합니다.
           </p>
           <div class="hero-actions">
-            <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
-              Inquire about a class
-            </button>
-            <button class="btn-ghost" onclick="document.getElementById('programs').scrollIntoView({behavior:'smooth'})">
-              View all programs
-            </button>
+            <a class="btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSetWowyfPVIwx1--eIpLa-6AFqLGdooi1s0FieLY15f2EWcQg/viewform" target="_blank" rel="noopener">
+              Book a class
+            </a>
+            <a class="btn-ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSfJ50WvPTsbMUtUi2sezJSjs2kBb7mUpbfD6NwODcwvV4tyhA/viewform" target="_blank" rel="noopener">
+              한국어 예약·상담
+            </a>
+            <a class="btn-ghost" href="#programs">View all classes</a>
           </div>
           <div class="hero-meta">
-            <span><span class="hero-meta-dot"></span> Small groups · English & Korean support</span>
-            <span>Located at Cheonmasan, Seo-gu, Busan</span>
+            <span><span class="hero-meta-dot"></span> Open daily 09:00 – 21:00</span>
+            <span>2F, Cheonmasan Sky Observatory, Seo-gu, Busan</span>
+            <span>English &amp; Korean</span>
           </div>
         </div>
 
         <aside class="hero-card">
-          <!-- Hero image placeholder -->
           <img
-            src="images/space.jpg"
-            alt="Korean cooking class at Cheonmasan"
-            class="img-muted"
+            src="images/hero-sunset.jpg"
+            alt="Busan harbor sunset seen from the windows of On The Road Studio, with a sunset proposal styling of flowers, candles and balloons"
+            width="872" height="946"
+            fetchpriority="high"
           />
-          <p class="images/space.jpg">
-          </p>
-          <div class="hero-card-badge">
-            ★ Signature classes
-          </div>
-          <div class="hero-card-title">Korean cooking & healing workshops</div>
-          <p class="hero-card-text">
-            Choose between two signature Korean cooking classes and three creative
-            healing classes, all hosted in a warm and intimate local space.
-          </p>
-          <div class="hero-taglist">
-            <span class="tag">Korean cooking</span>
-            <span class="tag">Gukbap & Kkakdugi</span>
-            <span class="tag">Gimbap & Tteokbokki</span>
-            <span class="tag">Craft · Flower · Coffee</span>
-          </div>
-          <div class="hero-stats">
-            <div class="hero-stat">
-              <strong>2 main</strong>
-              <span>Korean cooking classes</span>
-            </div>
-            <div class="hero-stat">
-              <strong>3 sub</strong>
-              <span>Craft, flower & coffee workshops</span>
+          <div class="hero-card-body">
+            <div class="hero-card-badge">★ Signature experience</div>
+            <div class="hero-card-title">Korean cooking &amp; flower workshops</div>
+            <p class="hero-card-text">
+              Small groups, beginner-friendly steps, and a sunset view over the
+              harbor — the studio turns a class into a slow afternoon in Busan.
+            </p>
+            <div class="hero-taglist">
+              <span class="tag">Korean cooking</span>
+              <span class="tag">Hand-drip coffee</span>
+              <span class="tag">Flower &amp; aroma</span>
+              <span class="tag">Proposal styling</span>
             </div>
           </div>
         </aside>
@@ -674,45 +878,52 @@
     <!-- About -->
     <section id="about">
       <div class="container">
-        <h2>About Local Connect – On The Road (Cheonmasan)</h2>
+        <h2>About On The Road Studio</h2>
         <p class="section-subtitle">
-          On The Road is a small local studio created by <strong>Local Connect</strong>,
-          designed for travelers and locals who want to feel Busan slowly – through
-          food, craft, and quiet time on the hill.
+          On The Road Studio is a small local studio created by <strong>Local Connect</strong>,
+          for travelers and locals who want to feel Busan slowly — through food,
+          flowers, coffee, and quiet time on the hill.
         </p>
         <div class="about-grid">
           <div>
             <div class="about-box">
               <strong>The space</strong>
               <ul class="about-list">
-                <li>Located on Cheonmasan hill in Seo-gu, Busan</li>
-                <li>Cozy indoor space suitable for small groups and private classes</li>
-                <li>Surrounded by local residential area, away from busy tourist streets</li>
-                <li>Perfect for slow travelers, friends, couples, and family groups</li>
+                <li>2F, Cheonmasan Sky Observatory, Seo-gu, Busan — a hilltop studio above the harbor</li>
+                <li>Floor-to-ceiling windows with a wide sunset view over Busan port</li>
+                <li>Cozy indoor space for small groups and private classes</li>
+                <li>Sunset proposal and dol-sang (first-birthday) styling set up on request</li>
               </ul>
             </div>
             <div class="about-box" style="margin-top: 14px;">
               <strong>Who it’s for</strong>
               <ul class="about-list">
                 <li>International visitors who want to learn real Korean food, not just take photos</li>
-                <li>Travelers looking for meaningful, hands-on experiences in Busan</li>
-                <li>Locals who want to enjoy cooking, coffee, flowers, and craft in a calm space</li>
+                <li>Locals looking for a calm one-day class in cooking, coffee, flowers or aroma</li>
+                <li>Couples and families planning a proposal, a birthday, or a small celebration</li>
               </ul>
             </div>
           </div>
           <div>
             <div class="about-box">
-              <strong>Host & instructor</strong>
+              <strong>Host &amp; instructor</strong>
               <p style="margin-top: 4px;">
                 <em>Ahn Yirae</em><br />
-                Founder of Local Connect & Program Director
+                Founder of Local Connect &amp; Program Director
               </p>
               <ul class="about-list" style="margin-top: 8px;">
                 <li>Professional background in physical therapy and wellness education</li>
-                <li>Experience running coffee, craft, and movement classes at schools, centers, and companies</li>
+                <li>Runs cooking, coffee, flower and movement classes at schools, centers, and companies</li>
                 <li>Designs programs that are beginner-friendly, warm, and easy to follow</li>
               </ul>
             </div>
+            <img
+              class="about-photo"
+              src="images/studio-interior.jpg"
+              alt="On The Road Studio interior with large windows and a long class table"
+              width="1400" height="647"
+              loading="lazy"
+            />
           </div>
         </div>
       </div>
@@ -721,127 +932,287 @@
     <!-- Programs / Classes -->
     <section id="programs">
       <div class="container">
-        <h2>Korean Cooking & Creative Classes</h2>
+        <h2>Classes &amp; Services</h2>
         <p class="section-subtitle">
-          Choose from two signature Korean cooking classes and three creative
-          healing workshops. All classes are small-group, hands-on, and suitable
-          for beginners.
+          All classes are small-group and hands-on, suitable for beginners. Dates and
+          times are arranged around your visit — just send us your preferred day.
         </p>
 
+        <div class="group-label">Korean cooking classes</div>
         <div class="cards-grid">
-          <!-- 1. Gukbap & Kkakdugi -->
+          <!-- Gukbap & Kkakdugi -->
           <article class="card">
             <div>
               <div class="pill">Main · Korean cooking</div>
-              <h3 class="card-title">Gukbap & Kkakdugi Class</h3>
+              <h3 class="card-title">Gukbap &amp; Kkakdugi Class
+                <span class="ko ko-sub">국밥 &amp; 깍두기</span>
+              </h3>
               <p class="card-text">
                 Learn how to make two of Korea’s most loved comfort foods:
-                warm and hearty <strong>Gukbap</strong> (Korean pork soup with rice)
+                warm and hearty <strong>Gukbap</strong> (Korean soup with rice)
                 and crunchy <strong>Kkakdugi</strong> (cubed radish kimchi).
-              </p>
-              <p class="card-text">
-                This class focuses on traditional Korean home-style flavors and
-                basic kimchi making. Perfect for travelers who want to taste
-                and understand real local food.
+                Traditional home-style flavors and basic kimchi making, with a
+                tasting at the end.
               </p>
             </div>
             <div class="card-footer">
-              · Duration: about 90–120 minutes<br />
-              · Level: Beginner-friendly (no cooking experience needed)<br />
-              · Includes ingredients, recipe card & tasting time
+              · About 90–120 minutes<br />
+              · Beginner-friendly, no cooking experience needed<br />
+              · Ingredients, recipe card &amp; tasting included
             </div>
           </article>
 
-          <!-- 2. Gimbap & Tteokbokki -->
+          <!-- Gimbap & Tteokbokki -->
           <article class="card">
             <div>
               <div class="pill">Main · Korean street food</div>
-              <h3 class="card-title">Gimbap & Tteokbokki Class</h3>
+              <h3 class="card-title">Gimbap &amp; Tteokbokki Class
+                <span class="ko ko-sub">김밥 &amp; 떡볶이</span>
+              </h3>
               <p class="card-text">
-                Make Korea’s most famous street food combo:
-                colorful <strong>Gimbap</strong> (Korean rice rolls) and
-                spicy-sweet <strong>Tteokbokki</strong> (rice cakes in gochujang sauce).
-              </p>
-              <p class="card-text">
-                A fun, interactive class where you roll, stir, taste, and take
-                photos. Great for friends, couples, and family travelers.
+                Make Korea’s most famous street-food combo: colorful
+                <strong>Gimbap</strong> (Korean rice rolls) and spicy-sweet
+                <strong>Tteokbokki</strong> (rice cakes in gochujang sauce).
+                Roll, stir, taste, and take photos — great for friends, couples,
+                and families.
               </p>
             </div>
             <div class="card-footer">
-              · Duration: about 90 minutes<br />
-              · Level: Beginner-friendly<br />
-              · Includes ingredients, recipe card & photo time
+              · About 90 minutes<br />
+              · Beginner-friendly<br />
+              · Ingredients, recipe card &amp; photo time included
             </div>
           </article>
 
-          <!-- 3. Craft Workshop -->
+          <!-- Noodle Making -->
           <article class="card">
             <div>
-              <div class="pill">Sub · Craft</div>
-              <h3 class="card-title">Korean-style Craft Workshop</h3>
+              <div class="pill">Main · Korean cooking</div>
+              <h3 class="card-title">Korean Noodle Making
+                <span class="ko ko-sub">한국식 국수 만들기</span>
+              </h3>
               <p class="card-text">
-                Enjoy a slow craft session making small handmade items using
-                simple materials. A relaxing way to unwind after sightseeing.
+                Make Korean noodles from scratch — knead and roll the dough, cut
+                it by hand, and finish a hot bowl with seasonal broth and
+                toppings. A hands-on class with plenty of flour, laughter, and
+                a warm meal at the window.
               </p>
             </div>
             <div class="card-footer">
-              · Focus on relaxation & creativity<br />
-              · Beginner-friendly, no prior skills needed<br />
-              · Suitable for groups and team-building
+              · About 90–120 minutes<br />
+              · Beginner-friendly, all equipment provided<br />
+              · Includes your own bowl of noodles &amp; recipe card
+            </div>
+          </article>
+        </div>
+
+        <div class="group-label">Coffee, flower &amp; styling</div>
+        <div class="cards-grid">
+          <!-- Hand-drip coffee -->
+          <article class="card">
+            <img
+              src="images/flower-wreath.jpg"
+              alt="Flower and candle wreath made in a flower and aroma one-day class"
+              width="1400" height="647"
+              loading="lazy"
+            />
+            <div>
+              <div class="pill">Sub · Coffee &amp; aroma</div>
+              <h3 class="card-title">Hand-Drip Coffee &amp; Aroma Class
+                <span class="ko ko-sub">핸드드립 커피 · 아로마</span>
+              </h3>
+              <p class="card-text">
+                Grind, pour, and taste hand-drip coffee with local beans, then
+                slow down with a simple aroma blending session. A short healing
+                program that pairs well with any cooking class.
+              </p>
+            </div>
+            <div class="card-footer">
+              · About 60–90 minutes<br />
+              · Beginner-friendly, equipment provided<br />
+              · Includes beans to take home &amp; your aroma blend
+            </div>
+          </article>
+
+          <!-- Flower & rattan one-day -->
+          <article class="card">
+            <img
+              src="images/moonjar-flowers.jpg"
+              alt="Moon jar floral centerpiece of sunflowers and white flowers"
+              width="946" height="1050"
+              loading="lazy"
+            />
+            <div>
+              <div class="pill">Sub · Flower &amp; craft</div>
+              <h3 class="card-title">Flower &amp; Rattan One-Day Class
+                <span class="ko ko-sub">플라워 · 라탄 원데이 클래스</span>
+              </h3>
+              <p class="card-text">
+                Make a flower arrangement or a small rattan piece with seasonal
+                materials — a calm, hands-on session with a finished work you can
+                carry home. Popular for dates, friends, and small group bookings.
+              </p>
+            </div>
+            <div class="card-footer">
+              · About 90 minutes<br />
+              · No experience needed<br />
+              · All materials included, gift-ready result
+            </div>
+          </article>
+
+          <!-- Custom bouquets -->
+          <article class="card">
+            <img
+              src="images/bouquet-yellow.jpg"
+              alt="Hand-tied yellow gerbera and white bouquet wrapped in cream paper"
+              width="946" height="1440"
+              loading="lazy"
+            />
+            <div>
+              <div class="pill">Flower · Custom order</div>
+              <h3 class="card-title">Custom Flower &amp; Wedding Bouquets
+                <span class="ko ko-sub">꽃다발 · 웨딩 부케 주문 제작</span>
+              </h3>
+              <p class="card-text">
+                Hand-tied bouquets, wedding bouquets, and full ceremony flower
+                decoration — graduation, anniversary, and season bouquets made to
+                order with a color and budget we plan together.
+              </p>
+            </div>
+            <div class="card-footer">
+              · Pre-order by message or the reservation form<br />
+              · Seasonal flowers, color theme of your choice<br />
+              · Ceremony and venue decoration available
             </div>
           </article>
         </div>
 
         <div class="cards-grid" style="margin-top: 20px;">
-          <!-- 4. Flower Class -->
+          <!-- Sunset proposal & dol-sang styling -->
           <article class="card">
+            <img
+              src="images/proposal-arch.jpg"
+              alt="White rose flower arch set up for a sunset proposal with a sofa and a harbor view"
+              width="1138" height="849"
+              loading="lazy"
+            />
             <div>
-              <div class="pill">Sub · Flower</div>
-              <h3 class="card-title">Flower Arrangement Class</h3>
+              <div class="pill">Private · Styling</div>
+              <h3 class="card-title">Private Sunset Proposal &amp; Dol-sang Styling
+                <span class="ko ko-sub">프로포즈 · 돌상 연출</span>
+              </h3>
               <p class="card-text">
-                Create your own flower basket or bouquet using seasonal flowers.
-                A calm, emotional healing experience loved by many visitors.
+                A private evening at the studio: flower arch, candles, balloons,
+                photo table, and the harbor sunset in the background. We also set
+                up dol-sang (first-birthday) tables for a small family
+                celebration.
               </p>
             </div>
             <div class="card-footer">
-              · Seasonal designs tailored to your visit<br />
-              · Gift-ready arrangements you can take home<br />
-              · Great for couples, friends, and special days
+              · Private booking, one couple or family at a time<br />
+              · Styling, flowers and setup included in the quote<br />
+              · Please inquire at least 1–2 weeks ahead
             </div>
           </article>
 
-          <!-- 5. Coffee Class -->
+          <!-- Studio rental / group program -->
           <article class="card">
             <div>
-              <div class="pill">Sub · Coffee</div>
-              <h3 class="card-title">Coffee Brewing & Aroma Class</h3>
+              <div class="pill">Group · Program</div>
+              <h3 class="card-title">Private Group &amp; Team Programs
+                <span class="ko ko-sub">단체 · 기업 프로그램</span>
+              </h3>
               <p class="card-text">
-                Experience Korean coffee culture through hand-drip brewing and
-                aroma tasting. Learn how to make and enjoy a cup slowly,
-                with simple mindfulness.
+                Combine cooking, coffee, flowers and aroma into one program for a
+                school, company, or travel group. We share a program outline with
+                timing and a quote in Korean and English.
               </p>
             </div>
             <div class="card-footer">
-              · Hand-drip brewing using local beans<br />
-              · Aroma-based relaxation & gentle sharing time<br />
-              · Works well as a short healing program
+              · Up to small-group size, arranged to your schedule<br />
+              · Korean / English program outline available<br />
+              · Please send your group size and preferred date
             </div>
           </article>
 
-          <!-- Image card (placeholder) -->
+          <!-- Visit card -->
           <article class="card">
             <div>
-              <div class="pill">Gallery · Image</div>
-              <h3 class="card-title">A glimpse of On The Road</h3>
-              <img
-                src="images/space.jpg"
-                alt="On The Road Cheonmasan studio interior"
-                class="img-muted"
-              />
-              <p class="images/space.jpg">
+              <div class="pill">Visit</div>
+              <h3 class="card-title">Opening Hours &amp; Location</h3>
+              <p class="card-text">
+                <strong>Daily 09:00 – 21:00</strong><br />
+                2F, Cheonmasan Sky Observatory,<br />
+                17-4 Haedoji-ro 183beon-gil, Seo-gu, Busan<br />
+                <span class="ko">부산광역시 서구 해돋이로 183번길 17-4,<br />천마산 하늘전망대 2층</span>
               </p>
             </div>
+            <div class="card-footer">
+              · Parking available near the observatory<br />
+              · Class bookings are confirmed by the reservation form<br />
+              · <a href="https://map.naver.com/p/search/%EC%B2%9C%EB%A7%88%EC%82%B0%20%ED%95%98%EB%8A%98%EC%A0%84%EB%A7%9D%EB%8C%80" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 500;">Open in Naver Map</a>
+            </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery">
+      <div class="container">
+        <h2>Inside the Studio</h2>
+        <p class="section-subtitle">
+          Bouquets, class tables, and the harbor sunset from the windows — a look
+          at what we make and where we make it.
+        </p>
+        <div class="gallery">
+          <figure>
+            <img src="images/hero-sunset.jpg" alt="Sunset over Busan harbor seen from the studio windows with a proposal styling of flowers and candles" width="872" height="946" loading="lazy" />
+            <figcaption>Harbor sunset from the studio · 제안 연출</figcaption>
+          </figure>
+          <figure>
+            <img src="images/proposal-arch.jpg" alt="White roses flower arch at sunset for a private proposal" width="1138" height="849" loading="lazy" />
+            <figcaption>Private sunset proposal styling</figcaption>
+          </figure>
+          <figure>
+            <img src="images/proposal-table.jpg" alt="Proposal table with a rose bouquet, candles, balloons and a 'Will you marry me?' sign" width="1376" height="1490" loading="lazy" />
+            <figcaption>Proposal table set-up</figcaption>
+          </figure>
+          <figure>
+            <img src="images/bouquet-yellow.jpg" alt="Yellow gerbera and white flower bouquet wrapped in cream paper" width="946" height="1440" loading="lazy" />
+            <figcaption>Custom bouquet · 졸업·기념일 꽃다발</figcaption>
+          </figure>
+          <figure>
+            <img src="images/moonjar-flowers.jpg" alt="Moon jar vase filled with sunflowers, yellow gerberas and white flowers on a sofa" width="946" height="1050" loading="lazy" />
+            <figcaption>Moon jar arrangement · 플라워 클래스</figcaption>
+          </figure>
+          <figure>
+            <img src="images/flower-wreath.jpg" alt="Wreath of pink and burgundy carnations with a lit candle" width="1400" height="647" loading="lazy" />
+            <figcaption>Flower &amp; candle wreath · 원데이 클래스</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Korea Grand Sale -->
+    <section id="grand-sale">
+      <div class="container">
+        <div class="sale">
+          <div class="sale-inner">
+            <div>
+              <span class="sale-badge">2027 Korea Grand Sale</span>
+              <h3>K-Inspired: MY KOREAN NAME</h3>
+              <p>
+                A special Korea Grand Sale program at On The Road Studio — give
+                yourself a Korean name, then bring it to life in a Korean cooking
+                or flower class above the Busan harbor.
+              </p>
+              <p class="sale-period">January 25 – February 3, 2027</p>
+            </div>
+            <a class="btn-white" href="https://docs.google.com/forms/d/e/1FAIpQLSetWowyfPVIwx1--eIpLa-6AFqLGdooi1s0FieLY15f2EWcQg/viewform" target="_blank" rel="noopener">
+              Join the program →
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -852,7 +1223,7 @@
         <h2>The On The Road Experience</h2>
         <p class="section-subtitle">
           We keep our classes small, warm, and practical. You don’t have to be
-          good at cooking or craft – just come as you are, and enjoy the time.
+          good at cooking or craft — just come as you are.
         </p>
 
         <div class="highlight">
@@ -861,35 +1232,37 @@
               <ul class="highlight-list">
                 <li>
                   <span class="check">✓</span>
-                  <span><strong>Small-group & private</strong> – classes are kept small so you can relax, ask questions, and move at your own pace.</span>
+                  <span><strong>Small-group &amp; private</strong> – classes stay small so you can relax, ask questions, and move at your own pace.</span>
                 </li>
                 <li>
                   <span class="check">✓</span>
-                  <span><strong>Local & personal</strong> – hosted by a Busan local who combines professional knowledge with a friendly, home-like mood.</span>
+                  <span><strong>Local &amp; personal</strong> – hosted by a Busan local who combines professional knowledge with a friendly, home-like mood.</span>
                 </li>
                 <li>
                   <span class="check">✓</span>
-                  <span><strong>Beginner-friendly</strong> – all steps are guided slowly with clear explanations; perfect even if it’s your first time.</span>
+                  <span><strong>Beginner-friendly</strong> – every step is guided slowly with clear explanations; perfect even if it’s your first time.</span>
                 </li>
                 <li>
                   <span class="check">✓</span>
-                  <span><strong>Flexible for groups</strong> – programs can be adapted for families, friends, schools, and corporate teams.</span>
+                  <span><strong>A view that does the rest</strong> – the harbor sunset, the hill, and the quiet street make the class part of the trip.</span>
+                </li>
+                <li>
+                  <span class="check">✓</span>
+                  <span><strong>Flexible for groups</strong> – programs can be adapted for families, friends, schools, and company teams.</span>
                 </li>
               </ul>
               <p class="highlight-note">
-                If you are a travel agency, school, or company, we can provide
-                a program outline and schedule proposal in both Korean and English.
+                If you are a travel agency, school, or company, we can provide a
+                program outline and schedule proposal in both Korean and English.
               </p>
             </div>
             <div>
-              <!-- Extra image placeholder -->
               <img
-                src="images/view.jpg"
-                alt="View from Cheonmasan in Busan"
-                class="img-muted"
+                src="images/harbor-view.jpg"
+                alt="View of Busan harbor and the city from the Cheonmasan observatory terrace"
+                width="740" height="493"
+                loading="lazy"
               />
-              <p class="images/space.jpg">
-              </p>
             </div>
           </div>
         </div>
@@ -899,50 +1272,65 @@
     <!-- Contact -->
     <section id="contact">
       <div class="container">
-        <h2>Contact & Booking</h2>
+        <h2>Contact &amp; Booking</h2>
         <p class="section-subtitle">
-          Please share your preferred date, time, number of people, and which
-          class you are interested in. We will reply with availability and details.
+          Tell us your preferred date, time, number of people, and which class you
+          are interested in — we will reply with availability and details.
+          <br /><span class="ko">원하시는 날짜·시간·인원과 클래스를 남겨주시면 확인 후 연락드립니다.</span>
         </p>
 
         <div class="contact-grid">
           <div class="contact-card">
+            <h3>Visit &amp; contact</h3>
             <div class="contact-item">
-              <span>Location:</span> Cheonmasan, Seo-gu, Busan, South Korea
+              <span class="label">Address</span>
+              <strong>2F, Cheonmasan Sky Observatory, 17-4 Haedoji-ro 183beon-gil, Seo-gu, Busan</strong>
+              <span class="ko ko-line">부산광역시 서구 해돋이로 183번길 17-4, 천마산 하늘전망대 2층</span>
+              <a class="map-link" href="https://map.naver.com/p/search/%EC%B2%9C%EB%A7%88%EC%82%B0%20%ED%95%98%EB%8A%98%EC%A0%84%EB%A7%9D%EB%8C%80" target="_blank" rel="noopener">Open in Naver Map →</a>
             </div>
             <div class="contact-item">
-              <span>Email:</span>
+              <span class="label">Hours</span>
+              <strong>Daily 09:00 – 21:00</strong>
+              <span class="ko ko-line">매일 09:00 – 21:00</span>
+            </div>
+            <div class="contact-item">
+              <span class="label">Phone</span>
+              <a href="tel:+821052293274">+82 10-5229-3274</a>
+              <span class="ko-line">010-5229-3274</span>
+            </div>
+            <div class="contact-item">
+              <span class="label">Email</span>
               <a href="mailto:localconnect1@naver.com">localconnect1@naver.com</a>
             </div>
             <div class="contact-item">
-              <span>Languages:</span> Korean · Simple English
+              <span class="label">Instagram</span>
+              <a href="https://www.instagram.com/ontheroad_by_localconnect/" target="_blank" rel="noopener">@ontheroad_by_localconnect</a>
             </div>
             <p class="small-text">
-              You can write in English or Korean. If you are a travel agency
-              or group organizer, please include your organization name.
+              You can write in English or Korean. Group organizers, please include
+              your organization name and group size.
             </p>
           </div>
 
           <div class="contact-card">
-            <form action="mailto:localconnect1@naver.com" method="post" enctype="text/plain">
-              <div>
-                <label for="name">Name / Organization</label>
-                <input type="text" id="name" name="name" placeholder="Your name or agency / group" required />
-              </div>
-              <div>
-                <label for="email">Your Email</label>
-                <input type="email" id="email" name="email" placeholder="you@example.com" required />
-              </div>
-              <div>
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="4" placeholder="Class type (Gukbap & Kkakdugi / Gimbap & Tteokbokki / Craft / Flower / Coffee), date, time, number of people, and any requests."></textarea>
-              </div>
-              <button type="submit" class="btn-primary">Send inquiry</button>
-              <p class="small-text">
-                This form uses your email program to send a message to
-                localconnect1@naver.com. If it does not work, please email us directly.
-              </p>
-            </form>
+            <h3>Reservation &amp; inquiry form</h3>
+            <div class="form-buttons">
+              <a class="primary" href="https://docs.google.com/forms/d/e/1FAIpQLSetWowyfPVIwx1--eIpLa-6AFqLGdooi1s0FieLY15f2EWcQg/viewform" target="_blank" rel="noopener">
+                Book a class · English form
+              </a>
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSfJ50WvPTsbMUtUi2sezJSjs2kBb7mUpbfD6NwODcwvV4tyhA/viewform" target="_blank" rel="noopener">
+                한국어 예약·상담 신청서
+              </a>
+            </div>
+            <p class="small-text">
+              Each form opens in a new tab in Google Forms — no email program
+              needed. Tell us your preferred date, time, number of people, and
+              the class you would like. We usually reply within a day.
+            </p>
+            <p class="small-text ko">
+              예약·상담은 위 신청서로 남겨주세요. 전화(010-5229-3274)나
+              카카오톡·인스타그램 DM으로도 문의하실 수 있습니다.
+            </p>
           </div>
         </div>
       </div>
@@ -952,8 +1340,11 @@
   <!-- Footer -->
   <footer>
     <div class="container footer-inner">
-      <div>© <span id="year"></span> Local Connect. All rights reserved.</div>
+      <div>© <span id="year"></span> On The Road Studio · Local Connect · Seo-gu, Busan</div>
       <div class="footer-links">
+        <a href="https://www.instagram.com/ontheroad_by_localconnect/" target="_blank" rel="noopener">Instagram</a>
+        <a href="mailto:localconnect1@naver.com">Email</a>
+        <a href="tel:+821052293274">Phone</a>
         <a href="#top">Back to top</a>
       </div>
     </div>
@@ -961,13 +1352,48 @@
 
   <script>
     // Mobile nav toggle
-    document.getElementById("nav-toggle").addEventListener("click", function () {
-      const nav = document.getElementById("nav-links");
-      nav.classList.toggle("open");
+    var navToggle = document.getElementById("nav-toggle");
+    var navLinks = document.getElementById("nav-links");
+    navToggle.addEventListener("click", function () {
+      var open = navLinks.classList.toggle("open");
+      navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    navLinks.addEventListener("click", function (e) {
+      if (e.target.tagName === "A") {
+        navLinks.classList.remove("open");
+        navToggle.setAttribute("aria-expanded", "false");
+      }
     });
 
     // Dynamic year
     document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "On The Road Studio",
+    "alternateName": "온더로드 스튜디오 / Local Connect",
+    "image": "images/hero-sunset.jpg",
+    "url": "https://localconnect-lab.github.io/ontheroadcheonmasan.github.io/",
+    "telephone": "+82-10-5229-3274",
+    "email": "localconnect1@naver.com",
+    "priceRange": "₩₩",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2F, Cheonmasan Sky Observatory, 17-4 Haedoji-ro 183beon-gil",
+      "addressLocality": "Seo-gu, Busan",
+      "addressCountry": "KR"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "09:00",
+      "closes": "21:00"
+    },
+    "sameAs": ["https://www.instagram.com/ontheroad_by_localconnect/"]
+  }
   </script>
 </body>
 </html>
