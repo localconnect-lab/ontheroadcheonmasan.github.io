@@ -7,10 +7,22 @@
   <meta name="description" content="On The Road Studio — a local healing space at Cheonmasan Sky Observatory, Seo-gu, Busan. Korean cooking classes, hand-drip coffee, flower &amp; aroma one-day classes, wedding bouquets and sunset proposal styling. Open daily 09:00–21:00." />
   <meta name="theme-color" content="#1d4ed8" />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://localconnect-lab.github.io/ontheroadcheonmasan.github.io/" />
+  <meta property="og:site_name" content="On The Road Studio" />
   <meta property="og:title" content="On The Road Studio — Busan, Cheonmasan" />
   <meta property="og:description" content="Korean cooking, hand-drip coffee and flower classes with a Busan harbor sunset view. 2F, Cheonmasan Sky Observatory, Seo-gu, Busan. Open daily 09:00–21:00." />
-  <meta property="og:image" content="images/hero-sunset.jpg" />
-  <link rel="icon" href="images/logo.jpg" />
+  <meta property="og:image" content="https://localconnect-lab.github.io/ontheroadcheonmasan.github.io/images/logo.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:image:alt" content="On The Road Studio circular emblem logo" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="On The Road Studio — Busan, Cheonmasan" />
+  <meta name="twitter:image" content="https://localconnect-lab.github.io/ontheroadcheonmasan.github.io/images/logo.jpg" />
+  <link rel="icon" type="image/png" sizes="512x512" href="images/logo.png" />
+  <link rel="icon" type="image/png" sizes="64x64" href="images/favicon-64.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -80,22 +92,52 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 12px 0;
+      gap: 12px;
+      padding: 10px 0;
     }
 
     .logo {
-      font-weight: 700;
-      font-size: 1.1rem;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+      color: #3a2a22;
     }
 
     .logo img {
-      height: 42px;
-      width: auto;
+      width: 56px;
+      height: 56px;
+      flex: none;
       display: block;
-      border-radius: 8px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 8px 18px rgba(58, 42, 34, 0.22);
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+      min-width: 0;
+    }
+
+    .logo-name {
+      font-size: 1.12rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      color: #3a2a22;
+    }
+
+    .logo-sub {
+      margin-top: 3px;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.17em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      color: #8a6a45;
     }
 
     .nav-links {
@@ -365,6 +407,7 @@
       width: 100%;
       aspect-ratio: 16 / 10;
       object-fit: cover;
+      object-position: center 35%;
       margin-top: 14px;
     }
 
@@ -702,11 +745,58 @@
     .footer-inner {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 18px 28px;
       align-items: center;
       justify-content: space-between;
       border-top: 1px solid #e5e7eb;
-      padding-top: 14px;
+      padding-top: 22px;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .footer-brand img {
+      width: 68px;
+      height: 68px;
+      flex: none;
+      display: block;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 8px 18px rgba(58, 42, 34, 0.22);
+    }
+
+    .footer-name {
+      display: block;
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: #3a2a22;
+      line-height: 1.2;
+    }
+
+    .footer-sub {
+      display: block;
+      margin-top: 3px;
+      font-size: 0.78rem;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 18px;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 18px;
+      padding-top: 12px;
+      border-top: 1px solid #e5e7eb;
+      font-size: 0.75rem;
+      color: var(--muted);
     }
 
     .footer-links {
@@ -761,7 +851,7 @@
         gap: 12px;
         position: absolute;
         right: 16px;
-        top: 62px;
+        top: calc(100% + 8px);
         background: var(--white);
         padding: 14px 18px;
         border-radius: 14px;
@@ -771,6 +861,25 @@
 
       .nav-toggle {
         display: block;
+      }
+
+      .logo {
+        gap: 10px;
+      }
+
+      .logo img {
+        width: 50px;
+        height: 50px;
+      }
+
+      .logo-name {
+        font-size: 0.98rem;
+        letter-spacing: 0.06em;
+      }
+
+      .logo-sub {
+        font-size: 0.62rem;
+        letter-spacing: 0.14em;
       }
 
       .hero-title {
@@ -788,6 +897,32 @@
       }
     }
 
+    @media (max-width: 380px) {
+      .logo {
+        gap: 8px;
+      }
+
+      .logo img {
+        width: 44px;
+        height: 44px;
+      }
+
+      .logo-name {
+        font-size: 0.86rem;
+        letter-spacing: 0.04em;
+      }
+
+      .logo-sub {
+        font-size: 0.58rem;
+        letter-spacing: 0.1em;
+      }
+
+      .footer-brand img {
+        width: 56px;
+        height: 56px;
+      }
+    }
+
     html {
       scroll-behavior: smooth;
     }
@@ -799,7 +934,11 @@
     <div class="container">
       <nav class="nav">
         <a class="logo" href="#top" aria-label="On The Road Studio home">
-          <img src="images/logo.jpg" alt="On The Road Studio logo" width="42" height="42" />
+          <img src="images/logo.jpg?v=20261218" alt="On The Road Studio circular emblem logo" width="56" height="56" />
+          <span class="logo-text">
+            <span class="logo-name">On The Road Studio</span>
+            <span class="logo-sub">Cheonmasan · Busan</span>
+          </span>
         </a>
         <div class="nav-links" id="nav-links">
           <a href="#about">About</a>
@@ -920,9 +1059,9 @@
             </div>
             <img
               class="about-photo"
-              src="images/studio-interior.jpg"
-              alt="On The Road Studio interior with large windows and a long class table"
-              width="1400" height="647"
+              src="images/moonjar-flowers.jpg"
+              alt="Yellow sunflower and white flower arrangement in a moon jar at On The Road Studio"
+              width="946" height="1050"
               loading="lazy"
             />
           </div>
@@ -1340,13 +1479,25 @@
 
   <!-- Footer -->
   <footer>
-    <div class="container footer-inner">
-      <div>© <span id="year"></span> On The Road Studio · Local Connect · Seo-gu, Busan</div>
-      <div class="footer-links">
-        <a href="https://www.instagram.com/ontheroad_by_localconnect/" target="_blank" rel="noopener">Instagram</a>
-        <a href="mailto:localconnect1@naver.com">Email</a>
-        <a href="tel:+821052293274">Phone</a>
-        <a href="#top">Back to top</a>
+    <div class="container">
+      <div class="footer-inner">
+        <a class="footer-brand" href="#top" aria-label="On The Road Studio home">
+          <img src="images/logo.jpg?v=20261218" alt="On The Road Studio circular emblem logo" width="68" height="68" loading="lazy" />
+          <span>
+            <span class="footer-name">On The Road Studio</span>
+            <span class="footer-sub">Korean cooking · hand-drip coffee · flower &amp; aroma classes<br />Cheonmasan Sky Observatory, Seo-gu, Busan</span>
+          </span>
+        </a>
+        <div class="footer-links">
+          <a href="https://www.instagram.com/ontheroad_by_localconnect/" target="_blank" rel="noopener">Instagram</a>
+          <a href="mailto:localconnect1@naver.com">Email</a>
+          <a href="tel:+821052293274">Phone</a>
+          <a href="#top">Back to top</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© <span id="year"></span> On The Road Studio · Local Connect · Seo-gu, Busan</div>
+        <div class="ko">온더로드 스튜디오 · 부산 서구 천마산 하늘전망대 2층</div>
       </div>
     </div>
   </footer>
@@ -1377,6 +1528,7 @@
     "name": "On The Road Studio",
     "alternateName": "온더로드 스튜디오 / Local Connect",
     "image": "images/hero-sunset.jpg",
+    "logo": "https://localconnect-lab.github.io/ontheroadcheonmasan.github.io/images/logo.jpg",
     "url": "https://localconnect-lab.github.io/ontheroadcheonmasan.github.io/",
     "telephone": "+82-10-5229-3274",
     "email": "localconnect1@naver.com",
